@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=81F71D&center=true&vCenter=true&width=435&lines=Robotics+Engineer+%7C+AI+Enthusiast;Masters+in+Autonomous+Systems;Mechatronics+%7C+Machine+Learning" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=81F71D&center=true&vCenter=true&width=435&lines=Robotics+Engineer+%7C+AI+Enthusiast;Masters+of+Autonomous+Systems;Mechatronics+%7C+Machine+Learning" alt="Typing SVG" />
   </a>
 </p>
 <br>
